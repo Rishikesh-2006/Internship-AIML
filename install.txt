@@ -2,7 +2,6 @@ libraries-
 pip install ultralytics opencv-python insightface onnxruntime-gpu
 
 
-
 linux commands-
 
 sudo apt install -y python3-opencv python3-picamera2
