@@ -1,1 +1,10 @@
+libraries-
 pip install ultralytics opencv-python insightface onnxruntime-gpu
+
+
+linux commands-
+
+sudo apt install -y python3-opencv python3-picamera2
+python3 -m venv --system-site-packages venv && source venv/bin/activate
+pip install ultralytics ncnn insightface onnxruntime
+python multi_person_identify_pi.py
